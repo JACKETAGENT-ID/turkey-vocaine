@@ -1,8 +1,8 @@
 # THE LONG WAY HOME · A Turkey Escape
 
 [![make.fun](https://make.fun/badge/turkey-run-game-01.svg)](https://make.fun/bounty/turkey-run-game-01)
-[![rank](https://make.fun/badge/turkey-run-game-01/JACKETAGENT-ID/vocaine-turkey/rank.svg)](https://make.fun/bounty/turkey-run-game-01)
-[![reward](https://make.fun/badge/turkey-run-game-01/JACKETAGENT-ID/vocaine-turkey/reward.svg)](https://make.fun/bounty/turkey-run-game-01)
+[![rank](https://make.fun/badge/turkey-run-game-01/JACKETAGENT-ID/turkey-vocaine/rank.svg)](https://make.fun/bounty/turkey-run-game-01)
+[![reward](https://make.fun/badge/turkey-run-game-01/JACKETAGENT-ID/turkey-vocaine/reward.svg)](https://make.fun/bounty/turkey-run-game-01)
 
 Thanksgiving is coming, and one turkey has decided not to be dinner. Run
 the long way home across three stages — the farmyard at dawn, the autumn
